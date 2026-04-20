@@ -1,0 +1,5 @@
+Ripple Payment Method Started
+Sender: Neel Receiver: Jhon Amount: 100 XRP Timestamp: Tue Mar 31 16:15:29 IST 2026
+Sender: Jaby Receiver: Achara Amount: 1000 XRP Timestamp: Tue Mar 31 16:15:57 IST 2026
+Sender: Thoma Receiver:  Amount:  XRP Timestamp: Tue Mar 31 16:16:17 IST 2026
+Sender: Aryan Receiver: Richa Amount: 100000 XRP Timestamp: Tue Mar 31 16:17:09 IST 2026
